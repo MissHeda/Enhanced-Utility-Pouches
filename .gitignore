@@ -8,5 +8,8 @@ keys/*
 .hemtt/local
 .hemttout
 hemtt.exe
+## Signing keys
+.hemttprivatekey
+.biprivatekey
 ## Python
 __pycache__/
