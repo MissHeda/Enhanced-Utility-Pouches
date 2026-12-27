@@ -14,8 +14,8 @@ and every client.
 | Pouch | Takes | Holds | Packed size |
 | --- | --- | --- | --- |
 | **Utility Pouch** | anything that fits - chemlights, smokes, cable ties, a map | 30 | 12 |
-| **Ammo Pouch** | magazines and grenades | 50 | 20 |
-| **Ammo Bag** | magazines, belts, grenades, rockets | 240 | 95 |
+| **Ammo Pouch** | magazines and grenades, ammunition of GreenMag Rework | 50 | 20 |
+| **Ammo Bag** | magazines, belts, grenades, rockets, ammunition of GreenMag Rework | 240 | 95 |
 | **Engineer Bag** | tools and explosives - toolkit, wire cutter, defusal kit, charges, mines | 200 | 80 |
 | **CBRN Bag** | CBRN gear - suit, respirator, breathing set, detector watch, filters, decon kit (vanilla, KAT, ACM) | 250 | 100 |
 

@@ -35,6 +35,8 @@ class EFAK_Kits {
         defaultContents = "";
         itemFilter = 0;
         itemTypes[] = {"magazine"};
+        // Loose rounds, packs, belts and clips of GreenMag Rework are items to the engine, not magazines.
+        whitelist = "gmr_*";
         POUCH_COMMON;
     };
 
@@ -48,6 +50,8 @@ class EFAK_Kits {
         defaultContents = "";
         itemFilter = 0;
         itemTypes[] = {"magazine"};
+        // Loose rounds, packs, belts and clips of GreenMag Rework are items to the engine, not magazines.
+        whitelist = "gmr_*";
         // A bag rather than a pouch: the hard realism modes unload it into the backpack.
         bag = 1;
         POUCH_COMMON;

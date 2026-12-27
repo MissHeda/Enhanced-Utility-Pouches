@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Copies Enhanced First Aid Kits' kit framework into this mod, so the pouches run without EFAK.
 
-The framework is EFAK's main, core, gui and arsenal addons - everything but its own kits (efak_kits),
-its medical addon and its compats. They are copied as EFAK built them, PBO for PBO, with their
+The framework is EFAK's main, core, gui, arsenal and compat_antistasi addons (Antistasi's arsenal counts
+kits of any mod by their type) - everything but its own kits (efak_kits), its medical addon and the
+other compats. They are copied as EFAK built them, PBO for PBO, with their
 signatures and EFAK's key: with both mods loaded the game finds the same addons twice and uses one
 of them, which only works while they are the same framework. So whenever an EFAK release raises
 EFAK_Framework >> revision (core's config.cpp), release this mod again with that release's framework;
@@ -21,7 +22,7 @@ import os
 import shutil
 import sys
 
-FRAMEWORK = ["main", "core", "gui", "arsenal"]
+FRAMEWORK = ["main", "core", "gui", "arsenal", "compat_antistasi"]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))

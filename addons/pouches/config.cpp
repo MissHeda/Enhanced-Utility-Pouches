@@ -2,7 +2,7 @@
 
 // The pouches are kits of Enhanced First Aid Kits' framework: its registry (EFAK_Kits) gives every
 // one its contents, capacity, settings, kit window and quick access - this addon only brings the
-// pouches. The framework (efak_main, efak_core, efak_gui, efak_arsenal) comes along as unchanged
+// pouches. The framework (efak_main, core, gui, arsenal and compat_antistasi) comes along as unchanged
 // copies of EFAK's own PBOs (tools/sync_framework.py), so the pouches run without EFAK; with EFAK
 // loaded the game finds the same addons twice and uses one of them.
 class CfgPatches {
